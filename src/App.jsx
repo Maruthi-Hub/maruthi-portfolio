@@ -47,6 +47,7 @@ function App() {
             Turning Data Into <br />
             <span>Meaningful Insights.</span>
           </h2>
+          <AnalyticsVisual />
 
           <p className="description">
             I'm a Data Analyst and MIS Professional passionate about
@@ -117,6 +118,45 @@ function App() {
 
     </div>
   );
+}
+
+function AnalyticsVisual() {
+  const bars = [
+    { skill: 'EXCEL', height: 45 },
+    { skill: 'SQL', height: 65 },
+    { skill: 'POWER BI', height: 85 },
+    { skill: 'PYTHON', height: 105 },
+    { skill: 'ANALYSIS', height: 125 },
+  ];
+
+  return (
+  <div className="bar-analytics">
+    <div className="bar-header">
+      <div>
+        <h3>Technical Skills</h3>
+      </div>
+      <span className="bar-badge">5 CORE SKILLS</span>
+    </div>
+
+    <div className="bar-chart">
+      {bars.map((bar, index) => (
+        <div className="bar-column" key={bar.skill}>
+          <div className="bar-track">
+            <div
+              className="bar-fill"
+              style={{
+                height: `${bar.height}%`,
+                animationDelay: `${index * 0.3}s`,
+              }}
+            />
+          </div>
+          <span>{bar.skill}</span>
+        </div>
+      ))}
+    </div>
+  </div>
+);
+
 }
 
 export default App;
