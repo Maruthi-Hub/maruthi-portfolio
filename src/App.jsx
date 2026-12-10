@@ -2,6 +2,47 @@ import './App.css';
 import { useState, useEffect, useRef } from 'react';
 
 function App() {
+  const [firstLine, setFirstLine] = useState('');
+const [secondLine, setSecondLine] = useState('');
+
+useEffect(() => {
+  const firstText = 'Turning Data Into';
+  const secondText = 'Meaningful Insights.';
+
+  let i = 0;
+  let j = 0;
+  let secondTimer;
+  let startSecondTimer;
+
+  setFirstLine('');
+  setSecondLine('');
+
+  const firstTimer = setInterval(() => {
+    i++;
+    setFirstLine(firstText.slice(0, i));
+
+    if (i >= firstText.length) {
+      clearInterval(firstTimer);
+
+      startSecondTimer = setTimeout(() => {
+        secondTimer = setInterval(() => {
+          j++;
+          setSecondLine(secondText.slice(0, j));
+
+          if (j >= secondText.length) {
+            clearInterval(secondTimer);
+          }
+        }, 75);
+      }, 350);
+    }
+  }, 75);
+
+  return () => {
+    clearInterval(firstTimer);
+    clearInterval(secondTimer);
+    clearTimeout(startSecondTimer);
+  };
+}, []);
   return (
     <div className="portfolio">
 
@@ -44,10 +85,10 @@ function App() {
             Maruthi<span>.</span>
           </h1>
 
-          <h2>
-            Turning Data Into <br />
-            <span>Meaningful Insights.</span>
-          </h2>
+          <h2 className="typewriter-heading">
+  <span>Turning Data Into</span>
+  <span className="typing-blue">Meaningful Insights.</span>
+</h2>
 
           <AnalyticsVisual />
 
@@ -112,56 +153,56 @@ function App() {
 
       </main>
 
-      {/* Projects Section */}
-      <section className="projects-section" id="projects">
+     {/* Projects Section */}
+<section className="projects-section" id="projects">
 
-        <div className="section-heading">
-          <span>MY WORK</span>
-          <h2>Featured Projects.</h2>
-          <p>Turning data into meaningful business insights.</p>
-        </div>
+  <div className="section-heading">
+    <span>MY WORK</span>
+    <h2>Featured Projects.</h2>
+    <p>Turning data into meaningful business insights.</p>
+  </div>
 
-        <div className="projects-grid">
+  <div className="projects-grid">
 
-          <div className="project-card">
-            <span>01 / DATA ANALYTICS</span>
-            <h3>Zomato Data Analysis</h3>
-            <p>
-              Analyzed restaurant data to identify customer preferences,
-              ratings, pricing patterns and business trends.
-            </p>
-            <div className="project-tools">
-              Excel · SQL · Power BI · Tableau
-            </div>
-          </div>
+    <div className="project-card">
+      <span>01 / DATA ANALYTICS</span>
+      <h3>Zomato Data Analysis</h3>
+      <p>
+        Analyzed restaurant data to identify customer preferences,
+        ratings, pricing patterns and business trends.
+      </p>
+      <div className="project-tools">
+        Excel · SQL · Power BI · Tableau
+      </div>
+    </div>
 
-          <div className="project-card">
-            <span>02 / BUSINESS INTELLIGENCE</span>
-            <h3>MIS Dashboard</h3>
-            <p>
-              Developed reporting dashboards to track operational
-              performance, KPIs and business progress.
-            </p>
-            <div className="project-tools">
-              Excel · Power BI · Google Sheets
-            </div>
-          </div>
+    <div className="project-card">
+      <span>02 / BUSINESS INTELLIGENCE</span>
+      <h3>MIS Dashboard</h3>
+      <p>
+        Developed reporting dashboards to track operational
+        performance, KPIs and business progress.
+      </p>
+      <div className="project-tools">
+        Excel · Power BI · Google Sheets
+      </div>
+    </div>
 
-          <div className="project-card">
-            <span>03 / DATA VISUALIZATION</span>
-            <h3>Sales Performance Analysis</h3>
-            <p>
-              Analyzed sales performance and created visual reports
-              to identify trends and key business metrics.
-            </p>
-            <div className="project-tools">
-              Excel · SQL · Power BI
-            </div>
-          </div>
+    <div className="project-card">
+      <span>03 / DATA VISUALIZATION</span>
+      <h3>Sales Performance Analysis</h3>
+      <p>
+        Analyzed sales performance and created visual reports
+        to identify trends and key business metrics.
+      </p>
+      <div className="project-tools">
+        Excel · SQL · Power BI
+      </div>
+    </div>
 
-        </div>
+  </div>
 
-      </section>
+</section>
 
       {/* Footer */}
       <footer>
