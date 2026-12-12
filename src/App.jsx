@@ -296,8 +296,8 @@ function App() {
         <div className="skill-tags">
           <span>Advanced Excel</span>
           <span>Pivot Tables</span>
-          <span>Charts</span>
-          <span>Formulas & Functions</span>
+          <span>INDEX-MATCH</span>
+          <span>SUMIFS & COUNTIFS</span>
           <span>LOOKUPS</span>
           <span>Conditional Formatting</span>
           <span>Data Validation</span>
@@ -325,6 +325,8 @@ function App() {
           <span>Clauses</span>
           <span>Data Filtering & Sorting</span>
           <span>Data Manipulation</span>
+          <span>CASE WHEN</span>
+          <span>Data Filtering</span>
           <span>Keys</span>
         </div>
       </div>
@@ -342,6 +344,7 @@ function App() {
         <div className="skill-tags">
           <span>Power BI</span>
           <span>Tableau</span>
+          <span>Power Point</span>
           <span>DAX</span>
           <span>KPIs & Metrics Design</span>
           <span>Power Query</span>
@@ -368,6 +371,7 @@ function App() {
           <span>Google Sheets</span>
           <span>Statistics</span>
           <span>ETL</span>
+          <span>Matplotlib</span>
         </div>
       </div>
 
@@ -387,7 +391,8 @@ function App() {
           <span>Data Cleaning</span>
           <span>Data Preparation</span>
           <span>Storytelling</span>
-          <span>Interactive Reports</span>
+          <span>Trend Analysis</span>
+          <span>Business Insights</span>
         </div>
       </div>
 
@@ -407,6 +412,7 @@ function App() {
           <span>Inventory</span>
           <span>Salesforce</span>
           <span>MIS Operations</span>
+          <span>Process Improvement</span>
         </div>
       </div>
 
@@ -415,53 +421,150 @@ function App() {
 
 </section>
 
-     {/* Projects Section */}
+     {/* PROJECTS SECTION */}
 <section className="projects-section" id="projects">
 
-  <div className="section-heading">
-    <span>MY WORK</span>
-    <h2>Featured Projects.</h2>
-    <p>Turning data into meaningful business insights.</p>
-  </div>
+  <div className="projects-container">
 
-  <div className="projects-grid">
-
-    <div className="project-card">
-      <span>01 / DATA ANALYTICS</span>
-      <h3>Zomato Data Analysis</h3>
-      <p>
-        Analyzed restaurant data to identify customer preferences,
-        ratings, pricing patterns and business trends.
-      </p>
-      <div className="project-tools">
-        Excel · SQL · Power BI · Tableau
-      </div>
+    {/* PROJECTS HEADING */}
+    <div className="projects-heading">
+      <span className="section-label">MY WORK</span>
+      <h2>Featured Projects<span className="logo-dot"></span></h2>
+      <p>Transforming data into meaningful business insights through analysis and visualization.</p>
     </div>
 
-    <div className="project-card">
-      <span>02 / BUSINESS INTELLIGENCE</span>
-      <h3>MIS Dashboard</h3>
-      <p>
-        Developed reporting dashboards to track operational
-        performance, KPIs and business progress.
-      </p>
-      <div className="project-tools">
-        Excel · Power BI · Google Sheets
-      </div>
-    </div>
+    {/* PROJECTS GRID */}
+    <div className="projects-grid">
 
-    <div className="project-card">
-      <span>03 / DATA VISUALIZATION</span>
-      <h3>Sales Performance Analysis</h3>
-      <p>
-        Analyzed sales performance and created visual reports
-        to identify trends and key business metrics.
-      </p>
-      <div className="project-tools">
-        Excel · SQL · Power BI
-      </div>
-    </div>
+      {/* PROJECT 01 - ZOMATO */}
+      <div className="project-card">
 
+        <div className="project-image">
+          <img src="/Images/zomato.webp" alt="Zomato Data Analysis" />
+          <span className="project-year">2025</span>
+        </div>
+
+        <div className="project-content">
+
+          <span className="project-category">ExcelR Edtech Pvt. Ltd.</span>
+
+          <h3>Zomato Data Analysis</h3>
+
+          <p>
+            Analyzed restaurant data using SQL and Excel, performed data
+            cleaning, and developed reports in Power BI and Tableau.
+            Explored restaurant performance, cuisines, price ranges,
+            ratings and business trends.
+          </p>
+
+          <div className="project-tags">
+            <span>SQL</span>
+            <span>Excel</span>
+            <span>Power BI</span>
+            <span>Tableau</span>
+            <span>DAX</span>
+            <span>Data Modeling</span>
+          </div>
+
+          <a
+  href="https://github.com/Maruthi-Hub/Project-Zomato"
+  target="_blank"
+  rel="noreferrer"
+  className="project-button"
+>
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06V22c0 .29.2.63.76.52A11.1 11.1 0 0 0 12 .9Z"
+    />
+  </svg>
+  <span>View Project</span>
+</a>
+
+        </div>
+      </div>
+
+      {/* PROJECT 02 - E-COMMERCE */}
+      <div className="project-card">
+
+        <div className="project-image">
+          <img src="/Images/olist.webp" alt="Olist E-Commerce Analysis" />
+          <span className="project-year">2025</span>
+        </div>
+
+        <div className="project-content">
+
+          <span className="project-category">ExcelR Edtech Pvt. Ltd.</span>
+
+          <h3>E-Commerce Olist Store Analysis</h3>
+
+          <p>
+            Analyzed raw e-commerce data and performed data cleaning
+            using SQL and Excel. Explored sales trends, customer behavior,
+            payment methods and delivery performance.
+          </p>
+
+          <div className="project-tags">
+            <span>SQL</span>
+            <span>Excel</span>
+            <span>Power BI</span>
+            <span>Tableau</span>
+            <span>DAX</span>
+            <span>Data Modeling</span>
+          </div>
+
+          <a
+  href="https://github.com/Maruthi-Hub/Project_E_Commerce"
+  target="_blank"
+  rel="noreferrer"
+  className="project-button"
+>
+  <svg viewBox="0 0 24 24" aria-hidden="true">
+    <path
+      fill="currentColor"
+      d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.53v-2.08c-3.1.67-3.76-1.32-3.76-1.32-.5-1.29-1.24-1.63-1.24-1.63-1.01-.69.08-.68.08-.68 1.12.08 1.71 1.15 1.71 1.15.99 1.7 2.6 1.21 3.23.92.1-.72.39-1.21.7-1.49-2.48-.28-5.09-1.24-5.09-5.52 0-1.22.44-2.22 1.15-3-.12-.28-.5-1.42.11-2.96 0 0 .94-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.11-1.45 3.05-1.15 3.05-1.15.61 1.54.23 2.68.11 2.96.72.78 1.15 1.78 1.15 3 0 4.29-2.61 5.23-5.1 5.51.4.35.75 1.02.75 2.06V22c0 .29.2.63.76.52A11.1 11.1 0 0 0 12 .9Z"
+    />
+  </svg>
+  <span>View Project</span>
+</a>
+
+        </div>
+      </div>
+
+      {/* PROJECT 03 - WATER SUPPLY */}
+      <div className="project-card">
+
+        <div className="project-image">
+          <img src="/Images/water-supply.webp" alt="Water Supply Management System" />
+          <span className="project-year">DURING DEGREE</span>
+        </div>
+
+        <div className="project-content">
+
+          <span className="project-category">Academic Project</span>
+
+          <h3>Water Supply Management System</h3>
+
+          <p>
+            Developed a system to optimize water supply using IoT sensors
+            for real-time data collection on water consumption and quality.
+          </p>
+
+          <div className="project-tags">
+            <span>IoT</span>
+            <span>Data Collection</span>
+            <span>Real-time Analysis</span>
+            <span>Problem Solving</span>
+          </div>
+
+          <div className="project-button project-button-disabled">
+            Academic Project
+          </div>
+
+        </div>
+      </div>
+
+    </div>
   </div>
 
 </section>
