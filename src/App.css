@@ -1,7 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
-/* GLOBAL RESET */
-
 * {
   margin: 0;
   padding: 0;
@@ -10,13 +8,19 @@
 
 html {
   scroll-behavior: smooth;
-  width: 100%;
+}
+
+/* GLOBAL LAYOUT */
+
+* {
+  box-sizing: border-box;
 }
 
 html,
 body {
+  margin: 0;
+  padding: 0;
   width: 100%;
-  min-height: 100%;
   overflow-x: hidden;
 }
 
@@ -26,13 +30,24 @@ body {
   color: #0f172a;
 }
 
-/* MAIN PORTFOLIO */
-
 .portfolio {
   width: 100%;
   max-width: 100%;
   min-height: 100vh;
-  overflow-x: clip;
+  overflow: hidden;
+}
+
+/* FULL-WIDTH PAGE CONTAINERS */
+
+.hero,
+.about-container,
+.skills-container,
+.projects-container,
+.contact-container {
+  width: 100%;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 /* NAVIGATION */
@@ -55,18 +70,6 @@ body {
   letter-spacing: -1px;
   display: inline-flex;
   align-items: center;
-}
-
-/* FULL-WIDTH SECTION CONTAINERS */
-
-.about-container,
-.skills-container,
-.projects-container,
-.contact-container {
-  width: 100%;
-  max-width: 100%;
-  margin-left: auto;
-  margin-right: auto;
 }
 
 /* BOUNCING LOGO DOT */
@@ -151,9 +154,8 @@ body {
 /* HERO SECTION */
 
 .hero {
-  width: 100%;
-  max-width: none;
-  margin: 0;
+  max-width: 1500px;
+  margin: auto;
   min-height: 680px;
   padding: 10px 15px 40px;
   display: flex;
@@ -164,12 +166,6 @@ body {
 
 .hero-content {
   flex: 1;
-  min-width: 0;
-  padding: 0 30px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
 }
 
 .availability {
@@ -207,6 +203,7 @@ body {
   line-height: 1.1;
   margin-bottom: 10px;
 }
+
 
 
 /* PREMIUM BUTTON DESIGN */
