@@ -1325,3 +1325,17 @@ margin-top: 20px;
     padding: 25px;
   }
 }
+.about-card,
+.skill-card,
+.project-card {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.about-card.show-card,
+.skill-card.show-card,
+.project-card.show-card {
+  opacity: 1;
+  transform: translateY(0);
+}

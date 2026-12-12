@@ -3,46 +3,79 @@ import { useState, useEffect, useRef } from 'react';
 
 function App() {
   const [firstLine, setFirstLine] = useState('');
-const [secondLine, setSecondLine] = useState('');
+  const [secondLine, setSecondLine] = useState('');
 
-useEffect(() => {
-  const firstText = 'Turning Data Into';
-  const secondText = 'Meaningful Insights.';
+  // TYPING ANIMATION
+  useEffect(() => {
+    const firstText = 'Turning Data Into';
+    const secondText = 'Meaningful Insights.';
 
-  let i = 0;
-  let j = 0;
-  let secondTimer;
-  let startSecondTimer;
+    let i = 0;
+    let j = 0;
+    let secondTimer;
+    let startSecondTimer;
 
-  setFirstLine('');
-  setSecondLine('');
+    setFirstLine('');
+    setSecondLine('');
 
-  const firstTimer = setInterval(() => {
-    i++;
-    setFirstLine(firstText.slice(0, i));
+    const firstTimer = setInterval(() => {
+      i++;
+      setFirstLine(firstText.slice(0, i));
 
-    if (i >= firstText.length) {
+      if (i >= firstText.length) {
+        clearInterval(firstTimer);
+
+        startSecondTimer = setTimeout(() => {
+          secondTimer = setInterval(() => {
+            j++;
+            setSecondLine(secondText.slice(0, j));
+
+            if (j >= secondText.length) {
+              clearInterval(secondTimer);
+            }
+          }, 75);
+        }, 350);
+      }
+    }, 75);
+
+    return () => {
       clearInterval(firstTimer);
+      clearInterval(secondTimer);
+      clearTimeout(startSecondTimer);
+    };
+  }, []);
 
-      startSecondTimer = setTimeout(() => {
-        secondTimer = setInterval(() => {
-          j++;
-          setSecondLine(secondText.slice(0, j));
+  // REPEATING SCROLL CARD ANIMATION
+  useEffect(() => {
+    const cards = document.querySelectorAll(
+      '.about-card, .skill-card, .project-card'
+    );
 
-          if (j >= secondText.length) {
-            clearInterval(secondTimer);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.remove('show-card');
+
+            // Restart animation
+            void entry.target.offsetWidth;
+
+            entry.target.classList.add('show-card');
+          } else {
+            entry.target.classList.remove('show-card');
           }
-        }, 75);
-      }, 350);
-    }
-  }, 75);
+        });
+      },
+      {
+        threshold: 0.2,
+      }
+    );
 
-  return () => {
-    clearInterval(firstTimer);
-    clearInterval(secondTimer);
-    clearTimeout(startSecondTimer);
-  };
-}, []);
+    cards.forEach((card) => observer.observe(card));
+
+    return () => observer.disconnect();
+  }, []);
+
   return (
     <div className="portfolio">
 
