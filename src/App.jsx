@@ -152,6 +152,235 @@ useEffect(() => {
         </div>
 
       </main>
+      
+{/* ABOUT SECTION */}
+<section className="about-section" id="about">
+  <div className="about-container">
+
+    <div className="about-heading">
+      <span className="section-label">GET TO KNOW ME</span>
+     <h2>About <span>Me<span className="logo-dot"></span></span></h2>
+      <p>Turning curiosity into insights and data into decisions.</p>
+    </div>
+
+    <div className="about-content">
+
+      <div className="about-text">
+        <h3>Beyond the Numbers</h3>
+
+        <p>
+          I'm an aspiring Data Analyst with a background in MIS
+          and data reporting. I enjoy working with data, identifying
+          patterns, and transforming raw information into meaningful
+          business insights.
+        </p>
+
+        <p>
+          I work with tools like Excel, SQL, Power BI, Tableau,
+          and Python to analyze data and build insightful reports
+          and dashboards.
+        </p>
+
+        <p>
+          My goal is to continuously improve my analytical skills
+          and solve real-world business problems through data.
+        </p>
+      </div>
+
+      <div className="about-cards">
+
+        <div className="about-card">
+         <span className="about-card-icon">
+  <svg viewBox="0 0 24 24">
+    <path d="M2 9L12 3L22 9L12 15L2 9Z" />
+    <path d="M6 12V16C9 19 15 19 18 16V12" />
+    <path d="M22 9V15" />
+  </svg>
+</span>
+          <div>
+            <h4>Education</h4>
+            <p>Pursuing M.Sc. PG at Sri Vani PG College. B.Sc. Graduate of Sri Vivekananda Degree College.</p>
+          </div>
+        </div>
+
+        <div className="about-card">
+          <span className="about-card-icon">
+  <svg viewBox="0 0 24 24">
+    <path d="M4 20V11H8V20" />
+    <path d="M10 20V5H14V20" />
+    <path d="M16 20V8H20V20" />
+  </svg>
+</span>
+          <div>
+            <h4>Experience</h4>
+            <p>2+ years of experience in MIS Operations and 9+ months in Data Analysis.</p>
+          </div>
+        </div>
+
+        <div className="about-card">
+          <span className="about-card-icon">
+  <svg viewBox="0 0 24 24">
+    <path d="M9 18H15" />
+    <path d="M10 22H14" />
+    <path d="M8.5 14.5C7 13.3 6 11.7 6 9.5A6 6 0 0 1 18 9.5C18 11.7 17 13.3 15.5 14.5C15 15 15 16 15 17H9C9 16 9 15 8.5 14.5Z" />
+  </svg>
+</span>
+          <div>
+            <h4>Passion</h4>
+            <p>Transforming complex datasets into clear, actionable business insights through visualization and storytelling.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+{/* SKILLS SECTION */}
+
+<section className="skills-section" id="skills">
+
+  <div className="skills-container">
+
+    {/* SKILLS HEADING */}
+    <div className="skills-heading">
+      <span className="section-label">WHAT I WORK WITH</span>
+      <h2>My Expertise<span className="logo-dot"></span></h2>
+      <p>Tools and technologies I use to turn data into meaningful insights.</p>
+    </div>
+
+    {/* SKILLS GRID */}
+    <div className="skills-grid">
+
+      {/* 01 - DATA ANALYSIS */}
+      <div className="skill-card">
+        <div className="skill-card-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 3v18h18" />
+            <path d="M7 14l4-4 4 3 5-7" />
+          </svg>
+        </div>
+        <h3>Data Analysis & Reporting</h3>
+        <div className="skill-tags">
+          <span>Advanced Excel</span>
+          <span>Pivot Tables</span>
+          <span>Charts</span>
+          <span>Formulas & Functions</span>
+          <span>LOOKUPS</span>
+          <span>Conditional Formatting</span>
+          <span>Data Validation</span>
+          <span>Power Query & Power Pivot</span>
+          <span>MIS Reports</span>
+          <span>Report Automation</span>
+        </div>
+      </div>
+
+      {/* 02 - DATABASE */}
+      <div className="skill-card">
+        <div className="skill-card-icon">
+          <svg viewBox="0 0 24 24">
+            <ellipse cx="12" cy="5" rx="8" ry="3" />
+            <path d="M4 5v14c0 4 16 4 16 0V5" />
+            <path d="M4 12c0 4 16 4 16 0" />
+          </svg>
+        </div>
+        <h3>Database & Querying</h3>
+        <div className="skill-tags">
+          <span>SQL</span>
+          <span>Joins</span>
+          <span>Aggregations</span>
+          <span>Subqueries</span>
+          <span>Clauses</span>
+          <span>Data Filtering & Sorting</span>
+          <span>Data Manipulation</span>
+          <span>Keys</span>
+        </div>
+      </div>
+
+      {/* 03 - DATA VISUALIZATION */}
+      <div className="skill-card">
+        <div className="skill-card-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M4 20V10h4v10" />
+            <path d="M10 20V4h4v16" />
+            <path d="M16 20v-7h4v7" />
+          </svg>
+        </div>
+        <h3>Data Visualization</h3>
+        <div className="skill-tags">
+          <span>Power BI</span>
+          <span>Tableau</span>
+          <span>DAX</span>
+          <span>KPIs & Metrics Design</span>
+          <span>Power Query</span>
+          <span>Dashboards & Reports</span>
+          <span>Buttons</span>
+          <span>Slicers</span>
+          <span>Filters & Drill-throughs</span>
+          <span>Bookmarks</span>
+        </div>
+      </div>
+
+      {/* 04 - PROGRAMMING */}
+      <div className="skill-card">
+        <div className="skill-card-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M8 5L2 12l6 7" />
+            <path d="M16 5l6 7-6 7" />
+            <path d="M14 3l-4 18" />
+          </svg>
+        </div>
+        <h3>Programming & Tools</h3>
+        <div className="skill-tags">
+          <span>Python</span>
+          <span>Google Sheets</span>
+          <span>Statistics</span>
+          <span>ETL</span>
+        </div>
+      </div>
+
+      {/* 05 - BUSINESS INTELLIGENCE */}
+      <div className="skill-card">
+        <div className="skill-card-icon">
+          <svg viewBox="0 0 24 24">
+            <path d="M3 3v18h18" />
+            <rect x="6" y="12" width="3" height="6" />
+            <rect x="11" y="8" width="3" height="10" />
+            <rect x="16" y="5" width="3" height="13" />
+          </svg>
+        </div>
+        <h3>Business Intelligence</h3>
+        <div className="skill-tags">
+          <span>Data Modeling</span>
+          <span>Data Cleaning</span>
+          <span>Data Preparation</span>
+          <span>Storytelling</span>
+          <span>Interactive Reports</span>
+        </div>
+      </div>
+
+      {/* 06 - MANAGEMENT & ERP */}
+      <div className="skill-card">
+        <div className="skill-card-icon">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="4" width="18" height="7" rx="2" />
+            <rect x="3" y="14" width="18" height="7" rx="2" />
+            <path d="M7 7.5h.01M7 17.5h.01" />
+          </svg>
+        </div>
+        <h3>Management & ERP</h3>
+        <div className="skill-tags">
+          <span>Operations Management</span>
+          <span>Procurement</span>
+          <span>Inventory</span>
+          <span>Salesforce</span>
+          <span>MIS Operations</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</section>
 
      {/* Projects Section */}
 <section className="projects-section" id="projects">
