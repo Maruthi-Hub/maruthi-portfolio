@@ -1808,3 +1808,262 @@ margin-top: 20px;
     font-size: 13px;
   }
 }
+/* DASHBOARD SHOWCASE */
+
+.dashboard-section {
+  padding: 50px 45px 100px;
+  background: #e9eaea;
+}
+
+.dashboard-container {
+  max-width: 1350px;
+  margin: auto;
+}
+
+.dashboard-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.dashboard-heading h2 {
+  font-size: 48px;
+  color: #111827;
+  margin: 12px 0;
+}
+
+.dashboard-heading p {
+  color: #64748b;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 650px;
+  margin: auto;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+/* DASHBOARD CARD */
+
+.dashboard-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  border-radius: 22px;
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+
+  transition: border-color 0.35s ease, box-shadow 0.35s ease;
+}
+
+.dashboard-card:hover {
+  border-color: rgba(37, 99, 235, 0.35);
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.12);
+}
+
+/* THUMBNAIL */
+
+.dashboard-image {
+  position: relative;
+  width: 100%;
+  height: 165px;
+  overflow: hidden;
+}
+
+.dashboard-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.6s ease;
+}
+
+.dashboard-card:hover .dashboard-image img {
+  transform: scale(1.07);
+}
+
+.dashboard-image::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 45%,
+    rgba(0, 0, 0, 0.65) 100%
+  );
+  pointer-events: none;
+}
+
+/* TOOL BADGE */
+
+.dashboard-tool {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  z-index: 2;
+
+  padding: 6px 12px;
+
+  color: #2563eb;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 30px;
+
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+}
+
+/* METRICS CAPSULE */
+
+.dashboard-metrics {
+  position: absolute;
+  left: 13px;
+  bottom: 13px;
+  z-index: 2;
+
+  padding: 7px 12px;
+
+  color: #fff;
+  background: rgba(255, 255, 255, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 30px;
+
+  backdrop-filter: blur(10px);
+
+  font-size: 10px;
+  font-weight: 600;
+}
+
+/* CARD CONTENT */
+
+.dashboard-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 18px;
+}
+
+.dashboard-content h3 {
+  color: #111827;
+  font-size: 16px;
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.dashboard-content p {
+  color: #64748b;
+  font-size: 12px;
+  line-height: 1.7;
+  margin-bottom: 14px;
+  text-align: left;
+}
+
+/* TECHNOLOGY CAPSULES */
+
+.dashboard-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-bottom: 14px;
+}
+
+.dashboard-tags span {
+  padding: 6px 11px;
+
+  color: #334155;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(37, 99, 235, 0.10);
+  border-radius: 30px;
+
+  font-size: 10px;
+  font-weight: 500;
+}
+
+/* VIEW DASHBOARD BUTTON */
+
+.dashboard-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  width: 100%;
+  margin-top: auto;
+  padding: 12px;
+
+  color: #fff;
+  background: #2563eb;
+  border-radius: 30px;
+
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow: 0 5px 12px rgba(37, 99, 235, 0.18);
+  transition: all 0.3s ease;
+}
+
+.dashboard-button:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+  .dashboard-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-section {
+    padding: 70px 22px;
+  }
+
+  .dashboard-heading h2 {
+    font-size: 38px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .dashboard-image {
+    height: 190px;
+  }
+
+  .dashboard-content {
+    padding: 20px;
+  }
+}
+/* DASHBOARD REPEATING SLIDE-UP ANIMATION */
+
+.dashboard-card {
+  animation: none;
+}
+
+.dashboard-card.show-card {
+  animation: dashboardSlideUp 0.7s ease both;
+}
+
+@keyframes dashboardSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

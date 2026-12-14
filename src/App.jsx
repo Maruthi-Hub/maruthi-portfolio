@@ -48,7 +48,7 @@ function App() {
   // REPEATING SCROLL CARD ANIMATION
 useEffect(() => {
   const cards = document.querySelectorAll(
-    '.about-card, .skill-card, .project-card, .experience-card'
+    '.about-card, .skill-card, .project-card, .experience-card, .dashboard-card'
   );
 
   const observer = new IntersectionObserver(
@@ -63,9 +63,7 @@ useEffect(() => {
         }
       });
     },
-    {
-      threshold: 0.15,
-    }
+    { threshold: 0.15 }
   );
 
   cards.forEach((card) => observer.observe(card));
@@ -761,6 +759,222 @@ useEffect(() => {
     </div>
   </div>
 
+</section>
+{/* DASHBOARD SHOWCASE */}
+<section className="dashboard-section" id="dashboards">
+
+  <div className="dashboard-container">
+
+    <div className="dashboard-heading">
+      <span className="section-label">DATA VISUALIZATION</span>
+      <h2>Interactive Dashboards<span className="logo-dot"></span></h2>
+      <p>
+        Interactive dashboards built with Power BI, Tableau and Excel
+        for data-driven insights and decision making.
+      </p>
+    </div>
+
+    <div className="dashboard-grid">
+
+      {/* ZOMATO - POWER BI */}
+      <div className="dashboard-card">
+        <div className="dashboard-image">
+          <img src="/Images/zomato-pbi.webp" alt="Zomato Power BI Dashboard" />
+          <span className="dashboard-tool">PBI</span>
+          <div className="dashboard-metrics">
+            15K+ Restaurants • 9 Countries • 140+ Cities
+          </div>
+        </div>
+
+        <div className="dashboard-content">
+          <h3>Zomato Restaurant Analysis - PBI</h3>
+          <p>
+            Interactive Power BI dashboard analyzing restaurant performance,
+            customer ratings, cuisine distribution, and price trends across
+            multiple cities and countries.
+          </p>
+
+          <div className="dashboard-tags">
+            <span>Power BI</span>
+            <span>DAX</span>
+            <span>Data Modeling</span>
+            <span>Slicers</span>
+            <span>KPIs</span>
+          </div>
+
+          <a href="#" className="dashboard-button">
+            View Dashboard ↗
+          </a>
+        </div>
+      </div>
+
+
+      {/* ZOMATO - TABLEAU */}
+      <div className="dashboard-card">
+        <div className="dashboard-image">
+          <img src="/Images/zomato-tableau.webp" alt="Zomato Tableau Dashboard" />
+          <span className="dashboard-tool">TBL</span>
+          <div className="dashboard-metrics">
+            15K+ Restaurants • 9 Countries • 140+ Cities
+          </div>
+        </div>
+
+        <div className="dashboard-content">
+          <h3>Zomato Restaurant Analysis - TBL</h3>
+          <p>
+            Interactive Tableau dashboard analyzing restaurant performance,
+            customer ratings, cuisine distribution, and price trends across
+            multiple cities and countries.
+          </p>
+
+          <div className="dashboard-tags">
+            <span>Tableau</span>
+            <span>Parameters</span>
+            <span>Data Modeling</span>
+            <span>Slicers</span>
+            <span>KPIs</span>
+          </div>
+
+          <a href="#" className="dashboard-button">
+            View Dashboard ↗
+          </a>
+        </div>
+      </div>
+
+
+      {/* ZOMATO - EXCEL */}
+      <div className="dashboard-card">
+        <div className="dashboard-image">
+          <img src="/Images/zomato-excel.webp" alt="Zomato Excel Dashboard" />
+          <span className="dashboard-tool">XLS</span>
+          <div className="dashboard-metrics">
+            15K+ Restaurants • 9 Countries • 140+ Cities
+          </div>
+        </div>
+
+        <div className="dashboard-content">
+          <h3>Zomato Restaurant Analysis - Excel</h3>
+          <p>
+            Interactive Excel dashboard analyzing restaurant performance,
+            customer ratings, cuisine distribution, and price trends across
+            multiple cities and countries.
+          </p>
+
+          <div className="dashboard-tags">
+            <span>Excel</span>
+            <span>Pivot Tables</span>
+            <span>Charts</span>
+            <span>Slicers</span>
+            <span>KPIs</span>
+          </div>
+
+          <a href="#" className="dashboard-button">
+            View Dashboard ↗
+          </a>
+        </div>
+      </div>
+
+
+      {/* E-COMMERCE - POWER BI */}
+      <div className="dashboard-card">
+        <div className="dashboard-image">
+          <img src="/Images/ecommerce-pbi.webp" alt="E-commerce Power BI Dashboard" />
+          <span className="dashboard-tool">PBI</span>
+          <div className="dashboard-metrics">
+            12M+ Payments on Weekday • 9K+ Orders • 4K+ Cities
+          </div>
+        </div>
+
+        <div className="dashboard-content">
+          <h3>E-Commerce Analysis - PBI</h3>
+          <p>
+            Interactive Power BI dashboard analyzing e-commerce sales,
+            customer behavior, payment methods, order trends, and delivery
+            performance.
+          </p>
+
+          <div className="dashboard-tags">
+            <span>Power BI</span>
+            <span>DAX</span>
+            <span>Data Modeling</span>
+            <span>Slicers</span>
+            <span>KPIs</span>
+          </div>
+
+          <a href="#" className="dashboard-button">
+            View Dashboard ↗
+          </a>
+        </div>
+      </div>
+
+
+      {/* E-COMMERCE - TABLEAU */}
+      <div className="dashboard-card">
+        <div className="dashboard-image">
+          <img src="/Images/ecommerce-tableau.webp" alt="E-commerce Tableau Dashboard" />
+          <span className="dashboard-tool">TBL</span>
+          <div className="dashboard-metrics">
+            12M+ Payments on Weekday • 9K+ Orders • 4K+ Cities
+          </div>
+        </div>
+
+        <div className="dashboard-content">
+          <h3>E-Commerce Analysis - Tableau</h3>
+          <p>
+            Interactive Tableau dashboard exploring e-commerce sales,
+            customer behavior, payment methods, order trends, and delivery
+            performance.
+          </p>
+
+          <div className="dashboard-tags">
+            <span>Tableau</span>
+            <span>Parameters</span>
+            <span>Data Modeling</span>
+            <span>Filters</span>
+            <span>KPIs</span>
+          </div>
+
+          <a href="#" className="dashboard-button">
+            View Dashboard ↗
+          </a>
+        </div>
+      </div>
+
+
+      {/* E-COMMERCE - EXCEL */}
+      <div className="dashboard-card">
+        <div className="dashboard-image">
+          <img src="/Images/ecommerce-excel.webp" alt="E-commerce Excel Dashboard" />
+          <span className="dashboard-tool">XLS</span>
+          <div className="dashboard-metrics">
+            12M+ Payments on Weekday • 9K+ Orders • 4K+ Cities
+          </div>
+        </div>
+
+        <div className="dashboard-content">
+          <h3>E-Commerce Analysis - Excel</h3>
+          <p>
+            Interactive Excel dashboard analyzing e-commerce sales,
+            customer behavior, payment methods, order trends, and delivery
+            performance.
+          </p>
+
+          <div className="dashboard-tags">
+            <span>Excel</span>
+            <span>Pivot Tables</span>
+            <span>Charts</span>
+            <span>Filters</span>
+            <span>KPIs</span>
+          </div>
+
+          <a href="#" className="dashboard-button">
+            View Dashboard ↗
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
 </section>
 
       {/* Footer */}
