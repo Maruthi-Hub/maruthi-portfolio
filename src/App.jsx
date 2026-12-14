@@ -780,7 +780,14 @@ useEffect(() => {
       <div className="dashboard-card">
         <div className="dashboard-image">
           <img src="/Images/zomato-pbi.webp" alt="Zomato Power BI Dashboard" />
-          <span className="dashboard-tool">PBI</span>
+          <span className="dashboard-tool">
+  <svg viewBox="0 0 48 48">
+    <rect x="5" y="25" width="9" height="17" rx="2" fill="#F2C811" />
+    <rect x="18" y="15" width="9" height="27" rx="2" fill="#F2C811" />
+    <rect x="31" y="6" width="9" height="36" rx="2" fill="#F2C811" />
+  </svg>
+  <span>Power BI</span>
+</span>
           <div className="dashboard-metrics">
             15K+ Restaurants • 9 Countries • 140+ Cities
           </div>
@@ -803,8 +810,13 @@ useEffect(() => {
           </div>
 
           <a href="#" className="dashboard-button">
-            View Dashboard ↗
-          </a>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="3" y="3" width="18" height="18" rx="3" />
+    <path d="M3 9h18M9 21V9M14 14h3M14 17h3" />
+  </svg>
+  <span>View Dashboard</span>
+</a>
         </div>
       </div>
 
@@ -813,7 +825,16 @@ useEffect(() => {
       <div className="dashboard-card">
         <div className="dashboard-image">
           <img src="/Images/zomato-tableau.webp" alt="Zomato Tableau Dashboard" />
-          <span className="dashboard-tool">TBL</span>
+          <span className="dashboard-tool">
+  <svg viewBox="0 0 48 48">
+    <path d="M22 3H26V17H22Z M17 8H31V12H17Z" fill="#1F5A85" />
+    <path d="M22 31H26V45H22Z M17 36H31V40H17Z" fill="#1F5A85" />
+    <path d="M3 22H17V26H3Z M8 17H12V31H8Z" fill="#1F5A85" />
+    <path d="M31 22H45V26H31Z M36 17H40V31H36Z" fill="#1F5A85" />
+    <rect x="19" y="19" width="10" height="10" rx="2" fill="#1F5A85" />
+  </svg>
+  <span>Tableau</span>
+</span>
           <div className="dashboard-metrics">
             15K+ Restaurants • 9 Countries • 140+ Cities
           </div>
@@ -836,8 +857,13 @@ useEffect(() => {
           </div>
 
           <a href="#" className="dashboard-button">
-            View Dashboard ↗
-          </a>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="3" y="3" width="18" height="18" rx="3" />
+    <path d="M3 9h18M9 21V9M14 14h3M14 17h3" />
+  </svg>
+  <span>View Dashboard</span>
+</a>
         </div>
       </div>
 
@@ -846,7 +872,13 @@ useEffect(() => {
       <div className="dashboard-card">
         <div className="dashboard-image">
           <img src="/Images/zomato-excel.webp" alt="Zomato Excel Dashboard" />
-          <span className="dashboard-tool">XLS</span>
+          <span className="dashboard-tool">
+  <svg viewBox="0 0 48 48">
+    <rect x="4" y="5" width="40" height="38" rx="5" fill="#21A366" />
+    <path d="M13 14L20 24L13 34H19L23 28L27 34H33L26 24L33 14H27L23 20L19 14Z" fill="white" />
+  </svg>
+  <span>Excel</span>
+</span>
           <div className="dashboard-metrics">
             15K+ Restaurants • 9 Countries • 140+ Cities
           </div>
@@ -869,8 +901,13 @@ useEffect(() => {
           </div>
 
           <a href="#" className="dashboard-button">
-            View Dashboard ↗
-          </a>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="3" y="3" width="18" height="18" rx="3" />
+    <path d="M3 9h18M9 21V9M14 14h3M14 17h3" />
+  </svg>
+  <span>View Dashboard</span>
+</a>
         </div>
       </div>
 
@@ -879,7 +916,14 @@ useEffect(() => {
       <div className="dashboard-card">
         <div className="dashboard-image">
           <img src="/Images/ecommerce-pbi.webp" alt="E-commerce Power BI Dashboard" />
-          <span className="dashboard-tool">PBI</span>
+          <span className="dashboard-tool">
+  <svg viewBox="0 0 48 48">
+    <rect x="5" y="25" width="9" height="17" rx="2" fill="#F2C811" />
+    <rect x="18" y="15" width="9" height="27" rx="2" fill="#F2C811" />
+    <rect x="31" y="6" width="9" height="36" rx="2" fill="#F2C811" />
+  </svg>
+  <span>Power BI</span>
+</span>
           <div className="dashboard-metrics">
             12M+ Payments on Weekday • 9K+ Orders • 4K+ Cities
           </div>
@@ -902,8 +946,13 @@ useEffect(() => {
           </div>
 
           <a href="#" className="dashboard-button">
-            View Dashboard ↗
-          </a>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="3" y="3" width="18" height="18" rx="3" />
+    <path d="M3 9h18M9 21V9M14 14h3M14 17h3" />
+  </svg>
+  <span>View Dashboard</span>
+</a>
         </div>
       </div>
 
@@ -912,7 +961,16 @@ useEffect(() => {
       <div className="dashboard-card">
         <div className="dashboard-image">
           <img src="/Images/ecommerce-tableau.webp" alt="E-commerce Tableau Dashboard" />
-          <span className="dashboard-tool">TBL</span>
+          <span className="dashboard-tool">
+  <svg viewBox="0 0 48 48">
+    <path d="M22 3H26V17H22Z M17 8H31V12H17Z" fill="#1F5A85" />
+    <path d="M22 31H26V45H22Z M17 36H31V40H17Z" fill="#1F5A85" />
+    <path d="M3 22H17V26H3Z M8 17H12V31H8Z" fill="#1F5A85" />
+    <path d="M31 22H45V26H31Z M36 17H40V31H36Z" fill="#1F5A85" />
+    <rect x="19" y="19" width="10" height="10" rx="2" fill="#1F5A85" />
+  </svg>
+  <span>Tableau</span>
+</span>
           <div className="dashboard-metrics">
             12M+ Payments on Weekday • 9K+ Orders • 4K+ Cities
           </div>
@@ -935,8 +993,13 @@ useEffect(() => {
           </div>
 
           <a href="#" className="dashboard-button">
-            View Dashboard ↗
-          </a>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="3" y="3" width="18" height="18" rx="3" />
+    <path d="M3 9h18M9 21V9M14 14h3M14 17h3" />
+  </svg>
+  <span>View Dashboard</span>
+</a>
         </div>
       </div>
 
@@ -945,7 +1008,13 @@ useEffect(() => {
       <div className="dashboard-card">
         <div className="dashboard-image">
           <img src="/Images/ecommerce-excel.webp" alt="E-commerce Excel Dashboard" />
-          <span className="dashboard-tool">XLS</span>
+          <span className="dashboard-tool">
+  <svg viewBox="0 0 48 48">
+    <rect x="4" y="5" width="40" height="38" rx="5" fill="#21A366" />
+    <path d="M13 14L20 24L13 34H19L23 28L27 34H33L26 24L33 14H27L23 20L19 14Z" fill="white" />
+  </svg>
+  <span>Excel</span>
+</span>
           <div className="dashboard-metrics">
             12M+ Payments on Weekday • 9K+ Orders • 4K+ Cities
           </div>
@@ -967,9 +1036,14 @@ useEffect(() => {
             <span>KPIs</span>
           </div>
 
-          <a href="#" className="dashboard-button">
-            View Dashboard ↗
-          </a>
+         <a href="#" className="dashboard-button">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+       strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+    <rect x="3" y="3" width="18" height="18" rx="3" />
+    <path d="M3 9h18M9 21V9M14 14h3M14 17h3" />
+  </svg>
+  <span>View Dashboard</span>
+</a>
         </div>
       </div>
 

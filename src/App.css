@@ -1993,26 +1993,30 @@ margin-top: 20px;
   display: flex;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-
+  gap: 10px;
   width: 100%;
   margin-top: auto;
-  padding: 12px;
-
-  color: #fff;
-  background: #2563eb;
-  border-radius: 30px;
-
-  font-size: 13px;
+  padding: 10px 20px;
+  color: #2563eb;
+  background: rgba(255, 255, 255, 0.55);
+  border: 2px solid rgba(37, 99, 235, 0.13);
+  border-radius: 40px;
+  font-size: 12px;
   font-weight: 600;
   text-decoration: none;
-
-  box-shadow: 0 5px 12px rgba(37, 99, 235, 0.18);
   transition: all 0.3s ease;
 }
 
+.dashboard-button svg {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+}
+
 .dashboard-button:hover {
-  background: #1d4ed8;
+  background: rgba(255, 255, 255, 0.9);
+  border-color: rgba(37, 99, 235, 0.35);
+  box-shadow: 0 5px 15px rgba(37, 99, 235, 0.10);
   transform: translateY(-2px);
 }
 
@@ -2046,24 +2050,38 @@ margin-top: 20px;
     padding: 20px;
   }
 }
-/* DASHBOARD REPEATING SLIDE-UP ANIMATION */
-
 .dashboard-card {
-  animation: none;
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
 }
 
 .dashboard-card.show-card {
-  animation: dashboardSlideUp 0.7s ease both;
+  opacity: 1;
+  transform: translateY(0);
+}
+.dashboard-tool {
+  position: absolute;
+  top: 13px;
+  right: 13px;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 7px 13px;
+  color: #2563eb;
+  background: rgba(255, 255, 255, 0.78);
+  border: 1px solid rgba(255, 255, 255, 0.9);
+  border-radius: 30px;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  font-size: 11px;
+  font-weight: 700;
 }
 
-@keyframes dashboardSlideUp {
-  from {
-    opacity: 0;
-    transform: translateY(25px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.dashboard-tool svg {
+  width: 17px;
+  height: 17px;
+  flex-shrink: 0;
 }
