@@ -46,35 +46,32 @@ function App() {
   }, []);
 
   // REPEATING SCROLL CARD ANIMATION
-  useEffect(() => {
-    const cards = document.querySelectorAll(
-      '.about-card, .skill-card, .project-card'
-    );
+useEffect(() => {
+  const cards = document.querySelectorAll(
+    '.about-card, .skill-card, .project-card, .experience-card'
+  );
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.remove('show-card');
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove('show-card');
+          void entry.target.offsetWidth;
+          entry.target.classList.add('show-card');
+        } else {
+          entry.target.classList.remove('show-card');
+        }
+      });
+    },
+    {
+      threshold: 0.15,
+    }
+  );
 
-            // Restart animation
-            void entry.target.offsetWidth;
+  cards.forEach((card) => observer.observe(card));
 
-            entry.target.classList.add('show-card');
-          } else {
-            entry.target.classList.remove('show-card');
-          }
-        });
-      },
-      {
-        threshold: 0.2,
-      }
-    );
-
-    cards.forEach((card) => observer.observe(card));
-
-    return () => observer.disconnect();
-  }, []);
+  return () => observer.disconnect();
+}, []);
 
   return (
     <div className="portfolio">
@@ -568,6 +565,203 @@ function App() {
   </div>
 
 </section>
+{/* EXPERIENCE SECTION */}
+<section className="experience-section" id="experience">
+
+  <div className="experience-container">
+
+    {/* EXPERIENCE HEADING */}
+    <div className="experience-heading">
+      <span className="section-label">MY PROFESSIONAL JOURNEY</span>
+      <h2>Work Experience<span className="logo-dot"></span></h2>
+      <p>My professional journey, responsibilities, and contributions.</p>
+    </div>
+
+    {/* EXPERIENCE TIMELINE */}
+    <div className="experience-timeline">
+
+      {/* 01 - EXCELR */}
+      <div className="experience-card">
+
+        <div className="experience-header">
+
+          <div className="experience-company">
+            <img src="\Images\Excelr.logo.webp" alt="ExcelR Logo" />
+
+            <div>
+              <h3>Data Analyst - Trainee</h3>
+              <p>ExcelR Edtech Pvt. Ltd. <span>•</span> Bengaluru, India</p>
+            </div>
+          </div>
+
+          <span className="experience-date">Feb 2025 - Nov 2025</span>
+
+        </div>
+
+        <p className="experience-description">
+          Handled real-time datasets to perform end-to-end data cleaning,
+          analysis, and visualization using Excel, SQL, Power BI, and Tableau.
+          Designed interactive dashboards that transformed raw data into
+          clear business insights. Implemented ETL workflows to streamline
+          data preparation and improve reporting accuracy.
+        </p>
+
+        <h4>KEY RESPONSIBILITIES:</h4>
+
+        <ul>
+          <li>Performed data cleaning, analysis, and visualization on real-time datasets.</li>
+          <li>Built interactive dashboards in Power BI and Tableau for business insights.</li>
+          <li>Used SQL and Excel for data extraction, transformation, and reporting.</li>
+          <li>Supported ETL processes and business intelligence workflows.</li>
+        </ul>
+
+        <div className="experience-tags">
+          <span>Advanced Excel</span>
+          <span>SQL</span>
+          <span>Power BI</span>
+          <span>Tableau</span>
+        </div>
+
+      </div>
+
+
+      {/* 02 - Z CLEAN */}
+      <div className="experience-card">
+
+        <div className="experience-header">
+
+          <div className="experience-company">
+           <img src="/Images/ZClean.logo.webp" alt="ZClean Logo" />
+            <div>
+              <h3>MIS Executive – Operations</h3>
+              <p>Z Clean Hygiene Care <span>•</span> Bengaluru, India</p>
+            </div>
+          </div>
+
+          <span className="experience-date">Feb 2024 - Jan 2025</span>
+
+        </div>
+
+        <p className="experience-description">
+          Managed regional operational data and prepared structured MIS
+          reports to support process execution. Maintained Excel-based
+          trackers for challans, invoices, billing status, closures,
+          and compliance reporting, sharing consolidated updates with stakeholders.
+        </p>
+
+        <h4>KEY RESPONSIBILITIES:</h4>
+
+        <ul>
+          <li>Prepared MIS reports for regional operational data.</li>
+          <li>Maintained Excel trackers for challans, invoices, and billing.</li>
+          <li>Tracked pending, completed, and delayed activities for timely closure.</li>
+          <li>Ensured data accuracy and compliance across reports.</li>
+          <li>Analyzed operational metrics to identify improvement areas.</li>
+        </ul>
+
+        <div className="experience-tags">
+          <span>Advanced Excel</span>
+          <span>MS Office</span>
+          <span>Tally ERP</span>
+          <span>Data Management</span>
+          <span>Reporting</span>
+        </div>
+
+      </div>
+
+
+      {/* 03 - QUESS */}
+      <div className="experience-card">
+
+        <div className="experience-header">
+
+          <div className="experience-company">
+            <img src="/Images/Quess.logo.webp" alt="Quess Logo" />
+
+            <div>
+              <h3>MIS Executive – HR & Commercial Operations</h3>
+              <p>Quess Corp Limited <span>•</span> Bengaluru, India</p>
+            </div>
+          </div>
+
+          <span className="experience-date">Feb 2023 - Jul 2023</span>
+
+        </div>
+
+        <p className="experience-description">
+          Prepared HR and commercial MIS reports covering salary, billing,
+          and compliance data. Maintained Excel-based trackers for cost
+          calculations, employee records, and recruitment status, ensuring
+          accuracy across HR, finance, and operations.
+        </p>
+
+        <h4>KEY RESPONSIBILITIES:</h4>
+
+        <ul>
+          <li>Prepared MIS reports for salary breakdowns, billing structures, and compliance data.</li>
+          <li>Maintained cost calculation and employee benefits trackers using Excel.</li>
+          <li>Managed HR and commercial MIS documentation with accuracy and consistency.</li>
+          <li>Tracked recruitment data including open positions, closures, and joining status.</li>
+        </ul>
+
+        <div className="experience-tags">
+          <span>Excel</span>
+          <span>Data Analysis</span>
+          <span>HR Analytics</span>
+          <span>Compliance Reporting</span>
+        </div>
+
+      </div>
+
+
+      {/* 04 - SALESFORCE */}
+      <div className="experience-card">
+
+        <div className="experience-header">
+
+          <div className="experience-company">
+            <img src="/Images/Salesforce.logo.webp" alt="Salesforce Logo" />
+
+            <div>
+              <h3>Salesforce Development Internship</h3>
+              <p>Salesforce Training <span>•</span> Remote</p>
+            </div>
+          </div>
+
+          <span className="experience-date">Jul 2022 - Sep 2022</span>
+
+        </div>
+
+        <p className="experience-description">
+          Completed an 8-week virtual internship covering Salesforce
+          fundamentals, organizational setup, process automation,
+          Apex, LWC, and API integration.
+        </p>
+
+        <h4>KEY RESPONSIBILITIES:</h4>
+
+        <ul>
+          <li>Completed Salesforce fundamentals and organizational setup.</li>
+          <li>Learned process automation and workflow management.</li>
+          <li>Developed skills in Apex programming and Lightning Web Components.</li>
+          <li>Earned Superbadges for Apex Specialist and Process Automation.</li>
+        </ul>
+
+        <div className="experience-tags">
+          <span>Salesforce</span>
+          <span>LWC</span>
+          <span>Apex</span>
+          <span>API Integration</span>
+          <span>VS Code</span>
+          <span>CLI</span>
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
 
       {/* Footer */}
       <footer>
@@ -682,4 +876,6 @@ function AnalyticsVisual() {
   );
 }
 
+
 export default App;
+
